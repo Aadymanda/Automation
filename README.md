@@ -15,3 +15,5 @@ node js
 pycharm
 algorithm 
 data science 
+algo
+
