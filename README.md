@@ -16,4 +16,5 @@ pycharm
 algorithm 
 data science 
 algo
+ajax
 
